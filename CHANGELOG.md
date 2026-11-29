@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.3.0
 
 * Charts: the chart button shows the pivot as bars, stacked bars, a line, a
   pie or a scatter chart, and follows it live. It can also break the current

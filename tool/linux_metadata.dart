@@ -56,6 +56,7 @@ const snapshotType = 'application/vnd.tessera.snapshot';
 /// on one): add the new version on its release day, before the tag, as
 /// `('1.0.0', '2026-11-10')`. Without any, the metainfo has no releases.
 const releases = <(String, String)>[
+  ('1.3.0', '2026-11-29'),
   ('1.2.1', '2026-11-08'),
   ('1.1.0', '2026-11-01'),
 ];

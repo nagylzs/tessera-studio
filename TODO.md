@@ -20,6 +20,13 @@ the Play internal testing bundle of CI run 42521353268; the Mac and
 Windows sessions have the list below and run it with the owner. 1.3.0 is
 submitted once 1.2.1 is live in every store (one submission at a time).
 
+**The round ended 2026-11-29 at `1.3.0+18`**, which passed on the pad (Play
+internal testing), Windows and the Mac, with iOS and macOS on TestFlight.
+With the owner's go that day `dev` went into `main` and was tagged
+`v1.3.0`; the stores get build 18 (Play bundle 18, Apple `1.3.0 (18)`,
+MSIX 1.3.18.0). What is still listed below as not seen stays for the next
+round.
+
 Results so far: the iPhone 14 runs TestFlight build 13; charts and the
 header tap work there (owner, 2026-11-09).
 
