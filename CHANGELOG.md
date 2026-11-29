@@ -50,9 +50,9 @@
 * On a Mac the window's title bar and the system's dialogs follow the app's
   Theme setting; until now Light on a dark Mac left a dark title bar over a
   light window.
-* On Windows, Linux and a Mac the grid has a horizontal scroll bar, beside
-  the vertical one: a pivot wider than the window gave no sign that it
-  scrolls sideways (tessera_flutter 0.2.10).
+* On Windows, Linux and a Mac the grid has scroll bars: a pivot wider or
+  taller than the window gave no sign that it scrolls (tessera_flutter
+  0.2.10 and 0.2.11).
 * Charts: in a low pane, where the chart's controls stay on one line and
   scroll sideways, a scroll bar under them shows that there are more.
 * iPhone Duo, unfolded and in landscape: the editors above the grid keep

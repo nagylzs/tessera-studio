@@ -79,7 +79,7 @@ it from Google Sheets as Excel.
   found: the grid had no vertical scroll bar (tessera_flutter 0.2.11), and
   the chart's controls, scrolling sideways in a low pane (1280 × 720 dp with
   the editors on top, a 1080p laptop at 150 %), gave no sign of it (a scroll
-  bar under them since). Both to be looked at on Windows in the next build.
+  bar under them since). Both to be looked at on Windows and the Mac at `1.3.0+18`.
 - Charts, chart exports, Share and the bundled fonts passed on the Mac at
   `1.3.0+16` (report `20261129-1430-mac`); Numbers is not installed there.
 - Whole numbers in XLSX and ODS (tessera_xlsx and tessera_ods 0.2.4):

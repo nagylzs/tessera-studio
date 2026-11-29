@@ -64,7 +64,8 @@ lives here.
   depth; its `docs/` is the fifteen-chapter user guide — read those
   before touching anything pivot-related, do not re-derive them here.
 - The committed `pubspec.yaml` depends on the **published** versions
-  (`tessera_flutter ^0.2.10` — a horizontal scroll bar on the desktops;
+  (`tessera_flutter ^0.2.11` — a vertical scroll bar on the desktops; 0.2.10
+  a horizontal one;
   0.2.9 headers that scroll with the values where they would fill the grid;
   0.2.8 the grid in a `CubeStyle` and
   `CubeStylePreview`, with tessera 0.2.4's style format, tessera_pdf 0.2.2's
