@@ -56,10 +56,11 @@ Phones (portrait):
 The chart and the gallery joined on 2026-11-08 for 1.3.0, which renumbered
 the shots after them. Retaken that day: `desktop`, `play-phone`,
 `play-tablet` and the feature graphic; on 2026-11-29 the four Apple sets
-(`apple-*`), at `1.3.0+16`. `microsoft` still has the five shots of 1.2.1
-under the old numbers and needs retaking on Windows before 1.3.0 is
-submitted (TODO.md, "Next device round"): until then it shows the app
-without its chart button.
+(`apple-*`) and `microsoft`, at `1.3.0+16`. On Windows the owner set each
+screen up at 150 % with the taskbar hidden and the Windows session captured
+the maximized window, which fills the 1920 × 1080 screen with its frame
+(`CopyFromScreen`: Win+Shift+S belonged to the remote desktop); its schema
+shot came from the menu's "Schema…", as `sales.csv` had a stored pivot.
 
 On a phone the "Show values as" submenu covers the whole screen, so the
 phone set shows the sheet instead.
