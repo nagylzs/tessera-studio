@@ -458,6 +458,27 @@ void main() {
       });
     }
 
+    testWidgets('controls that scroll sideways show their bar', (tester) async {
+      _size(tester, 1000, 490);
+      _register();
+      await _toCube(tester);
+      await _showChart(tester);
+      final bar = tester.widget<Scrollbar>(
+        find.descendant(
+          of: find.byType(ChartPanel),
+          matching: find.byWidgetPredicate(
+            (w) =>
+                w is Scrollbar &&
+                w.controller != null &&
+                w.controller!.position.axis == Axis.horizontal,
+          ),
+        ),
+      );
+      expect(bar.thumbVisibility, isTrue);
+      expect(bar.controller!.position.maxScrollExtent, greaterThan(0));
+      expect(tester.takeException(), isNull);
+    });
+
     testWidgets('Esc and back bring it back', (tester) async {
       await full(tester, 1400, 900);
       await tester.sendKeyEvent(LogicalKeyboardKey.escape);

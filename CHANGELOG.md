@@ -53,6 +53,8 @@
 * On Windows, Linux and a Mac the grid has a horizontal scroll bar, beside
   the vertical one: a pivot wider than the window gave no sign that it
   scrolls sideways (tessera_flutter 0.2.10).
+* Charts: in a low pane, where the chart's controls stay on one line and
+  scroll sideways, a scroll bar under them shows that there are more.
 * iPhone Duo, unfolded and in landscape: the editors above the grid keep
   clear of the status column at the side; the Wi-Fi icon covered the
   Columns box's +.

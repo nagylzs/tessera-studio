@@ -110,6 +110,9 @@ class _ChartPanelState extends State<ChartPanel> {
   ChartContent? _content;
   Object? _contentKey;
 
+  /// Scrolls the controls sideways in a low pane.
+  final _controlsScroll = ScrollController();
+
   @override
   void initState() {
     super.initState();
@@ -131,6 +134,7 @@ class _ChartPanelState extends State<ChartPanel> {
   @override
   void dispose() {
     _settling?.cancel();
+    _controlsScroll.dispose();
     widget.controller.removeListener(_controllerChanged);
     super.dispose();
   }
@@ -225,7 +229,7 @@ class _ChartPanelState extends State<ChartPanel> {
             // than a chart needs: the pane scrolls then, nothing is cut
             final needed =
                 40 * scale +
-                8 +
+                14 +
                 chartMinHeight(context) +
                 (caption.isEmpty ? 0 : 4 + 32 * scale);
             final low = constraints.maxHeight < math.max(420, needed);
@@ -243,12 +247,22 @@ class _ChartPanelState extends State<ChartPanel> {
                           ? ScrollConfiguration(
                               behavior: ScrollConfiguration.of(context)
                                   .copyWith(
+                                    scrollbars: false,
                                     dragDevices: PointerDeviceKind.values
                                         .toSet(),
                                   ),
-                              child: SingleChildScrollView(
-                                scrollDirection: Axis.horizontal,
-                                child: Row(spacing: 8, children: controls),
+                              // its bar always shows: nothing else says
+                              // that there are more controls to the side
+                              child: Scrollbar(
+                                controller: _controlsScroll,
+                                thumbVisibility: true,
+                                child: SingleChildScrollView(
+                                  controller: _controlsScroll,
+                                  scrollDirection: Axis.horizontal,
+                                  // the bar's own lane
+                                  padding: const EdgeInsets.only(bottom: 10),
+                                  child: Row(spacing: 8, children: controls),
+                                ),
                               ),
                             )
                           : Wrap(
@@ -265,7 +279,7 @@ class _ChartPanelState extends State<ChartPanel> {
                     ),
                   ],
                 ),
-                const SizedBox(height: 8),
+                SizedBox(height: low ? 4 : 8),
                 Expanded(child: figure),
                 if (caption.isNotEmpty)
                   Padding(
