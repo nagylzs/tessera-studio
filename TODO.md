@@ -27,6 +27,16 @@ With the owner's go that day `dev` went into `main` and was tagged
 MSIX 1.3.18.0). What is still listed below as not seen stays for the next
 round.
 
+Submitted 2026-11-29 evening, all in review: Play production 18, iOS and
+macOS `1.3.0 (18)` (automatic release), Microsoft Submission 4 (publishes
+on certification). GitHub Release `v1.3.0` published that day. The store
+pages' texts and pictures were updated in all 14 languages; on Play and the
+App Store through their APIs, whose keys live outside the repository, on
+the owner's laptop. At every release, diff `store/listing` and
+`store/screenshots` against the last tag first: the pages change with the
+app. Left: the privacy page of 2026-11-09 on nagylzs.eu, and ticking the
+release item when all four stores are live.
+
 Results so far: the iPhone 14 runs TestFlight build 13; charts and the
 header tap work there (owner, 2026-11-09).
 
