@@ -47,6 +47,9 @@
   values (tessera_flutter 0.2.9).
 * The grid style gallery closes on a tap on a style, like the language and
   theme dialogs; the "Color by depth" switch leaves it open.
+* On a Mac the window's title bar and the system's dialogs follow the app's
+  Theme setting; until now Light on a dark Mac left a dark title bar over a
+  light window.
 * Android: a Google Sheet in Drive, which "Open file…" used to grey out
   without a word, can now be tapped and says what to do: Drive gives a
   Google Sheet to other apps only as a PDF, so it has to be downloaded from

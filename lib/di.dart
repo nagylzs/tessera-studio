@@ -7,6 +7,7 @@ import 'files/file_opener.dart';
 import 'files/open_requests.dart';
 import 'platform/links.dart';
 import 'platform/system_bars.dart';
+import 'platform/window_appearance.dart';
 import 'state/app_state.dart';
 import 'state/layout_store.dart';
 import 'state/schema_store.dart';
@@ -22,6 +23,7 @@ void registerServices() {
     ..registerSingleton<OpenRequests>(OpenRequests.forPlatform())
     ..registerSingleton<SystemBars>(const PlatformSystemBars())
     ..registerSingleton<LinkOpener>(const PlatformLinkOpener())
+    ..registerSingleton<WindowAppearance>(const PlatformWindowAppearance())
     ..registerSingleton<ExportTarget>(const PlatformExportTarget())
     ..registerSingleton<SchemaStore>(PreferencesSchemaStore())
     ..registerSingleton<LayoutStore>(PreferencesLayoutStore())

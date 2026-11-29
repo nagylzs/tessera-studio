@@ -1,10 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:get_it/get_it.dart';
+import 'package:signals_flutter/signals_flutter.dart';
 
 import 'app.dart';
 import 'di.dart';
 import 'files/open_requests.dart';
 import 'licenses.dart';
+import 'platform/window_appearance.dart';
 import 'state/app_state.dart';
 import 'state/settings.dart';
 import 'style/style_gallery.dart';
@@ -18,7 +20,10 @@ Future<void> main(List<String> args) async {
   WidgetsFlutterBinding.ensureInitialized();
   registerLicenses();
   registerServices();
-  await GetIt.I<AppSettings>().load(); // before the first frame: no flash
+  final settings = GetIt.I<AppSettings>();
+  await settings.load(); // before the first frame: no flash
+  // The Mac's title bar follows the Theme setting, now and on every change.
+  effect(() => GetIt.I<WindowAppearance>().apply(settings.themeMode.value));
   GetIt.I.registerSingleton<StyleGallery>(await StyleGallery.load());
   final state = GetIt.I<AppState>();
   if (args.isNotEmpty) state.loadFrom(args.first);

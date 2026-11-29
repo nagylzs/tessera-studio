@@ -69,6 +69,10 @@ it from Google Sheets as Excel.
   with two or three row dimensions, and beside a chart with the divider
   drawn to its limit on the pad and the Mac, the headers scroll away with
   the values and the values can be reached; with room again they stay put.
+- The Mac's title bar (since `1.3.0+16`): Theme… Light, Dark and System
+  in the app, on a light and on a dark Mac; the title bar, the menus and
+  the save dialog follow the app, at start too, and System follows the Mac
+  again.
 - Whole numbers in XLSX and ODS (tessera_xlsx and tessera_ods 0.2.4):
   counts and integer sums without decimals in Excel (Windows has none;
   LibreOffice is checked) and in Numbers on the Mac or the iPhone.
@@ -79,13 +83,6 @@ it from Google Sheets as Excel.
       the help for expressions, Done): tessera_flutter's `ExpressionHelp`
       on a page of its own, without insertion, to read before opening an
       editor; with the open file's columns where there is one.
-- [ ] On the Mac the window's title bar follows the system appearance,
-      not the app's Theme setting: Light in the app on a dark Mac gives a
-      dark title bar over a light window (found 2026-10-20 taking the
-      Mac shots, which were therefore taken with the Mac's appearance
-      matching). Set the window's `NSAppearance` from `AppSettings.themeMode`
-      (aqua / darkAqua / nil for System) through a small channel. Polish,
-      not a release blocker.
 - [ ] Cube page follow-ups: a "Settings" entry to restore the automatic
       layout after an explicit choice.
 - [ ] Save/load a pivot layout as a `.json` file (`CubeConfig` /
@@ -273,7 +270,8 @@ it from Google Sheets as Excel.
         the MSIX 1.2.12.0 is out in the Microsoft Store (2026-11-09).
         Google Play's 1.2.1 is live too (2026-11-09: the store page is
         public, rated PEGI 3, and IARC's notice of the rating came the
-        same day). Only macOS is left.
+        same day). macOS 1.2.1 is Ready for Distribution as well (seen in
+        App Store Connect on 2026-11-29): 1.2.1 is out in every store.
       - The README's "Not released yet" note gave way to the store
         links (2026-11-01); Google Play's joined them on 2026-11-08,
         while its production release was still in review.
@@ -396,6 +394,11 @@ it from Google Sheets as Excel.
       in its place, and full screen; remembered per structure; exported as
       PNG, SVG and PDF in four looks. What is left before they ship is the
       "Charts, before they ship" item.
+- [x] On the Mac the title bar followed the system appearance, not the
+      app's Theme setting (found 2026-10-20). `WindowAppearance` sets the
+      application's `NSAppearance` from `AppSettings.themeMode` through the
+      channel `eu.nagylzs.tessera_studio/window` (2026-11-29, in
+      `1.3.0+16`); to be seen on the Mac, "Next device round".
 - [x] A grid narrower than its row headers, or lower than its header rows,
       showed no values (the Mac, 2026-11-07: the chart's divider at its
       limit, and a low window with "Editors on top"). tessera_flutter 0.2.9

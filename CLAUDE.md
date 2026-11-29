@@ -284,6 +284,13 @@ the next step.
   links.dart`, `url_launcher` in the external browser; a fake in
   tests). Its "View licenses" page lists the packages and Noto Sans
   (`registerLicenses` in `lib/licenses.dart`, called by `main`).
+  On a Mac the title bar, the menus and the system's dialogs follow the
+  Theme setting too (2026-11-29): `WindowAppearance`
+  (`lib/platform/window_appearance.dart`, in get_it) sends `setAppearance`
+  with the mode's name on the channel `eu.nagylzs.tessera_studio/window`,
+  which `MainFlutterWindow.swift` answers by setting `NSApp.appearance`
+  (aqua, darkAqua, nil for the system); `main` calls it in an `effect` on
+  `themeMode`. Every other platform ignores it.
 - `lib/state/app_state.dart`: `AppState` with the `document`,
   `opening`, `loading` (`LoadProgress?`) and `loadFailure` signals,
   `openFile()` (picker; returns an `OpenFailure` for the UI to localise
