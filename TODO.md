@@ -79,8 +79,9 @@ it from Google Sheets as Excel.
   found: the grid had no vertical scroll bar (tessera_flutter 0.2.11), and
   the chart's controls, scrolling sideways in a low pane (1280 × 720 dp with
   the editors on top, a 1080p laptop at 150 %), gave no sign of it (a scroll
-  bar under them since). Both passed on Windows at `1.3.0+18` (report `20261129-1700-laptop`);
-  the Mac is to follow.
+  bar under them since). Both passed on Windows at `1.3.0+18` (report `20261129-1700-laptop`)
+  and on the Mac (report `20261129-1823-mac`). iOS and macOS `1.3.0 (18)`
+  are on TestFlight since 2026-11-29.
 - The pad at `1.3.0+18` (Play internal testing, 2026-11-29, the owner's
   taps, screenshots over adb): the chart beside the grid and above it, a
   pie's slice box, full screen, the gallery and a style applied from it,
