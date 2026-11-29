@@ -69,10 +69,17 @@ it from Google Sheets as Excel.
   with two or three row dimensions, and beside a chart with the divider
   drawn to its limit on the pad and the Mac, the headers scroll away with
   the values and the values can be reached; with room again they stay put.
+  Passed on the Mac 2026-11-29 (report `20261129-1102-mac`).
 - The Mac's title bar (since `1.3.0+16`): Theme… Light, Dark and System
   in the app, on a light and on a dark Mac; the title bar, the menus and
   the save dialog follow the app, at start too, and System follows the Mac
-  again.
+  again. Passed 2026-11-29 on a dark Mac.
+- The grid's horizontal scroll bar (tessera_flutter 0.2.10, since
+  `1.3.0+17`), on the Mac and Windows: a pivot wider than the window shows
+  it along the bottom while it scrolls and under the pointer, and it drags;
+  beside a chart it belongs to the grid's pane.
+- Charts, chart exports, Share and the bundled fonts passed on the Mac at
+  `1.3.0+16` (report `20261129-1430-mac`); Numbers is not installed there.
 - Whole numbers in XLSX and ODS (tessera_xlsx and tessera_ods 0.2.4):
   counts and integer sums without decimals in Excel (Windows has none;
   LibreOffice is checked) and in Numbers on the Mac or the iPhone.

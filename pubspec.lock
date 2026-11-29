@@ -774,10 +774,10 @@ packages:
     dependency: "direct main"
     description:
       name: tessera_flutter
-      sha256: "49cacb64893010c0f1b2b92249c08e55a9ed396a92c76a553bf4834ce70507c9"
+      sha256: "81c404e7803010200d3b5aa3dbfd16f75bd5416b3b6e841f34b56b545f835b2c"
       url: "https://pub.dev"
     source: hosted
-    version: "0.2.9"
+    version: "0.2.10"
   tessera_html:
     dependency: "direct main"
     description:
