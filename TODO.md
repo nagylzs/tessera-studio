@@ -34,8 +34,8 @@ pages' texts and pictures were updated in all 14 languages; on Play and the
 App Store through their APIs, whose keys live outside the repository, on
 the owner's laptop. At every release, diff `store/listing` and
 `store/screenshots` against the last tag first: the pages change with the
-app. Left: the privacy page of 2026-11-09 on nagylzs.eu, and ticking the
-release item when all four stores are live.
+app. The privacy page of 2026-11-09 is online since that evening. Left:
+ticking the release item when all four stores are live.
 
 Results so far: the iPhone 14 runs TestFlight build 13; charts and the
 header tap work there (owner, 2026-11-09).
