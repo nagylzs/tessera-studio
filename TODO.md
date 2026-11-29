@@ -345,8 +345,12 @@ it from Google Sheets as Excel.
       Inner display in portrait (669 × 951, top 82): the bar below the inset
       is dead as well, so a fixed top margin would not cover it; inner
       landscape (951 × 669, right 84) too. Others report it on Apple's
-      forums (thread 848062) with no word on real devices. Open: find out
-      what a real Duo does, or try a later runtime, before changing the app.
+      forums (thread 848062) with no word on real devices. The taps never
+      reach Flutter (a global pointer route logged nothing for them; inner
+      portrait is dead down to about y = 179 pt, report `20261129-1415-mac`),
+      so iOS or DeviceHub holds them back and no margin of ours fits every
+      shape. Open: find out what a real Duo does, or try a later runtime,
+      before changing the app.
 - [ ] After the first release: register `application/vnd.tessera.snapshot`
       with IANA naming Tessera Studio as the application (form and field
       values in `../tessera/TODO.md`), then claim the type in the file

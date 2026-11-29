@@ -556,13 +556,18 @@ Widget Function(double, TitleMeta) _categoryTitles(
     final centre = (i + 0.5) * slot;
     final from = math.max(0.0, centre - step * slot / 2);
     final to = math.min(meta.parentAxisSize, centre + step * slot / 2);
+    // a little air, or neighbours cut short read as one word
+    final width = math.max(to - from - 4, 0.0);
     return SideTitleWidget(
+      // fl_chart measures the child once and keeps that for good, so a
+      // label whose width changed with the pane stayed where its old width
+      // had been fitted in, over its neighbour (found 2026-11-29 on the Mac)
+      key: ValueKey((i, width)),
       meta: meta,
       // a name wider than its bar stays on the chart at both ends
       fitInside: SideTitleFitInsideData.fromTitleMeta(meta),
       child: SizedBox(
-        // a little air, or neighbours cut short read as one word
-        width: math.max(to - from - 4, 0),
+        width: width,
         child: ancestors == null
             ? line(own)
             : Column(

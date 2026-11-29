@@ -523,6 +523,41 @@ void main() {
     expect(_state.cube.controller.value!.selection, isNotNull);
   });
 
+  testWidgets('axis labels keep to their bars when the pane narrows', (
+    tester,
+  ) async {
+    _data = [
+      'region,product,amount,units',
+      for (var i = 10; i < 22; i++) 'Region number $i,p1,$i,1',
+    ].join('\n');
+    addTearDown(() => _data = _csv);
+    _size(tester, 1600, 900);
+    _register();
+    await _toCube(tester);
+    await _showChart(tester);
+    List<Rect> labels() => [
+      for (final e in find.textContaining('Region number').evaluate())
+        if (e.findAncestorWidgetOfExactType<SideTitleWidget>() != null)
+          tester.getRect(find.byWidget(e.widget)),
+    ]..sort((a, b) => a.left.compareTo(b.left));
+    void expectApart() {
+      final rects = labels();
+      expect(rects.length, greaterThan(1));
+      for (var i = 1; i < rects.length; i++) {
+        expect(rects[i].left, greaterThanOrEqualTo(rects[i - 1].right));
+      }
+    }
+
+    expectApart();
+    // fl_chart measures a label once: one that changes its width must not
+    // keep the place its old width gave it at the chart's edge
+    for (final width in [1300.0, 1100.0, 950.0]) {
+      tester.view.physicalSize = Size(width, 900);
+      await tester.pumpAndSettle();
+      expectApart();
+    }
+  });
+
   testWidgets('every kind draws, or says why it cannot', (tester) async {
     _size(tester, 1400, 900);
     _register();
