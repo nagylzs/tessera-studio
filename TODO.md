@@ -80,6 +80,17 @@ it from Google Sheets as Excel.
   the chart's controls, scrolling sideways in a low pane (1280 × 720 dp with
   the editors on top, a 1080p laptop at 150 %), gave no sign of it (a scroll
   bar under them since). Both to be looked at on Windows and the Mac at `1.3.0+18`.
+- The pad at `1.3.0+18` (Play internal testing, 2026-11-29, the owner's
+  taps, screenshots over adb): the chart beside the grid and above it, a
+  pie's slice box, full screen, the gallery and a style applied from it,
+  the Share dialog, a chart as PNG and PDF and a Newsprint pivot as PDF
+  (Noto Serif embedded, read back here), and the open dialog: a `.tsnp` and
+  a `.jsonl` from Downloads, a Google Sheet's message, a Google Doc as
+  unsupported, an `.xlsx` from Drive, cancelling. Not tried: a Drive file
+  with the network off, as every file the owner has there was already
+  cached. Two cosmetic points for later: a pie's tapped slice is forgotten
+  when the chart goes full screen (the pie's own state), and in portrait
+  Android's gesture bar crosses the current cell line's descenders.
 - Charts, chart exports, Share and the bundled fonts passed on the Mac at
   `1.3.0+16` (report `20261129-1430-mac`); Numbers is not installed there.
 - Whole numbers in XLSX and ODS (tessera_xlsx and tessera_ods 0.2.4):
