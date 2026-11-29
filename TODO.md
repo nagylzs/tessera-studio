@@ -54,10 +54,10 @@ it from Google Sheets as Excel.
   iPhone and the pad a tap on a region's name expands or collapses it, a
   swipe across it scrolls without toggling, and "Total" folds everything
   only through its `−`.
-- Store screenshots for 1.3.0 on the Mac and Windows: `apple-iphone`,
-  `apple-iphone-medium`, `apple-ipad`, `apple-mac` and `microsoft` in the
-  new shot list of `store/screenshots/README.md` (charts second, the style
-  gallery before the dark shot); the desktop and Google Play sets are done.
+- Store screenshots for 1.3.0 on Windows: `microsoft` in the new shot list
+  of `store/screenshots/README.md` (charts second, the style gallery before
+  the dark shot); the desktop and Google Play sets are done, the four Apple
+  sets since 2026-11-29.
 - Android's own open dialog (`1.3.0+15`), on the pad and a phone: a Google
   Sheet in Drive can be tapped and says it is a Google Sheet, which Drive
   gives out only as a PDF, and to download it as Excel; a Google Doc says

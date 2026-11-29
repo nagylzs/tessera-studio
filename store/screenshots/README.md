@@ -55,10 +55,10 @@ Phones (portrait):
 
 The chart and the gallery joined on 2026-11-08 for 1.3.0, which renumbered
 the shots after them. Retaken that day: `desktop`, `play-phone`,
-`play-tablet` and the feature graphic. The Apple sets (`apple-*`) and
-`microsoft` still have the five or six shots of 1.2.1 under the old
-numbers and need retaking on the Mac and Windows before 1.3.0 is
-submitted (TODO.md, "Next device round"): until then they show the app
+`play-tablet` and the feature graphic; on 2026-11-29 the four Apple sets
+(`apple-*`), at `1.3.0+16`. `microsoft` still has the five shots of 1.2.1
+under the old numbers and needs retaking on Windows before 1.3.0 is
+submitted (TODO.md, "Next device round"): until then it shows the app
 without its chart button.
 
 On a phone the "Show values as" submenu covers the whole screen, so the
@@ -249,6 +249,9 @@ Things that got in the way (2026-10-20):
   while a menu is open. Refocus DeviceHub before the capture; for the
   "Show values as" shot the top 64 rows came from shot 1 (identical
   elsewhere: `magick compare -metric AE` on the strips gave 0).
+  On 2026-11-29 only captures taken while DeviceHub had the focus were
+  clean: a 3-second series of captures while the owner clicked its title
+  bar, and shots 1–4 got their clock strip (500 × 64 px) from `6-styles`.
 - iPad pointer hover effects: park the pointer on empty space.
 - An "Open with" while a sheet is open leaves the sheet over the new
   file (TODO.md): close sheets and dialogs before the next `openurl`.
@@ -276,9 +279,11 @@ Copy the built app to a scratch folder and open each file with `open -a
 needs Screen Recording permission): click the window's title bar (an
 inactive window has grey traffic lights), ⌘⇧4, Space, Option-click the
 window; for the menu shot, open the menu and capture without leaving
-the window. The title bar follows the Mac's appearance, not the app's
-Theme (TODO.md): switch the Mac to Light or Dark and leave the app on
-System. Processing: `magick raw.png -alpha extract -threshold 99.9%
+the window. The title bar follows the app's Theme since `1.3.0+16`, so
+the Mac's appearance can stay as it is. The owner's Mac runs AeroSpace,
+which tiles and resizes the window: the shots build set its frame again
+4, 8 and 12 s after the start, and the window was made floating
+(`aerospace layout floating --window-id <id>`). Processing: `magick raw.png -alpha extract -threshold 99.9%
 -format %@ info:` gives the opaque window (`2880x1800+X+Y`, also when
 the shadow was included); crop it, then fill the transparent rounded
 corners by compositing it over a canvas in the bottom edge's colour
