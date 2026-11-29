@@ -555,13 +555,19 @@ class _WorkbenchPageState extends State<WorkbenchPage> {
         break;
     }
     if (!editorsInline) return content;
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        EditorsPanel(document: document, cube: state.cube),
-        Expanded(child: content),
-        CurrentCellLine(controller: ctrl),
-      ],
+    // The editors' buttons reach the window's sides, where a folded-open
+    // phone in landscape has its status column: beside it, like the bar.
+    return SafeArea(
+      top: false,
+      bottom: false,
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          EditorsPanel(document: document, cube: state.cube),
+          Expanded(child: content),
+          CurrentCellLine(controller: ctrl),
+        ],
+      ),
     );
   }
 

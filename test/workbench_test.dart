@@ -140,6 +140,20 @@ void main() {
     expect(find.text('3 rows imported'), findsOneWidget);
   });
 
+  testWidgets('the editors keep clear of a status column at the side', (
+    tester,
+  ) async {
+    // an iPhone Duo's inner display in landscape
+    _size(tester, 951, 669);
+    tester.view.padding = const FakeViewPadding(right: 84, bottom: 34);
+    tester.view.viewPadding = const FakeViewPadding(right: 84, bottom: 34);
+    _register();
+    await _toCube(tester);
+    expect(tester.getRect(find.byType(EditorsPanel)).right, 951 - 84);
+    expect(tester.getRect(find.byType(CubeView)).right, 951 - 84);
+    expect(tester.getRect(find.byType(EditorsPanel)).left, 0);
+  });
+
   testWidgets('a narrow window shows the cube alone; the sheet holds the '
       'editors; the menu switches layouts', (tester) async {
     _size(tester, 400, 800);

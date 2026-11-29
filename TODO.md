@@ -336,6 +336,17 @@ it from Google Sheets as Excel.
       2007 × 2853) become required in April 2027 for apps built with the
       iOS 27.1 SDK or later (Apple's screenshot specifications, checked
       2026-10-20); a simulator for it, once Xcode has one.
+      Tried 2026-11-29 on the simulator (iOS 27.2 seed runtime, DeviceHub;
+      `~/transfer` report `20261129-1345-mac`): the captures have these
+      sizes, but no set could be taken, as the app bar takes no taps there.
+      Outer display in portrait (466 × 678 pt, padding right 84, top 0): the
+      top 44 pt are dead across the width, in Apple's Settings too, which
+      leaves them empty; in landscape they are live with the same padding.
+      Inner display in portrait (669 × 951, top 82): the bar below the inset
+      is dead as well, so a fixed top margin would not cover it; inner
+      landscape (951 × 669, right 84) too. Others report it on Apple's
+      forums (thread 848062) with no word on real devices. Open: find out
+      what a real Duo does, or try a later runtime, before changing the app.
 - [ ] After the first release: register `application/vnd.tessera.snapshot`
       with IANA naming Tessera Studio as the application (form and field
       values in `../tessera/TODO.md`), then claim the type in the file

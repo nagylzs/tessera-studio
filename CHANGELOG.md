@@ -50,6 +50,9 @@
 * On a Mac the window's title bar and the system's dialogs follow the app's
   Theme setting; until now Light on a dark Mac left a dark title bar over a
   light window.
+* iPhone Duo, unfolded and in landscape: the editors above the grid keep
+  clear of the status column at the side; the Wi-Fi icon covered the
+  Columns box's +.
 * Android: a Google Sheet in Drive, which "Open file…" used to grey out
   without a word, can now be tapped and says what to do: Drive gives a
   Google Sheet to other apps only as a PDF, so it has to be downloaded from
