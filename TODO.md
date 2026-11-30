@@ -28,7 +28,8 @@ MSIX 1.3.18.0). What is still listed below as not seen stays for the next
 round.
 
 iOS 1.3.0 approved and out on 2026-11-30 (Ready for Distribution); macOS
-in review that day.
+in review that day. Microsoft Store: Submission 4 (1.3.18.0) is out since
+2026-11-30 too.
 
 Submitted 2026-11-29 evening, all in review: Play production 18, iOS and
 macOS `1.3.0 (18)` (automatic release), Microsoft Submission 4 (publishes
