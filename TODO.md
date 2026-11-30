@@ -394,7 +394,8 @@ it from Google Sheets as Excel.
       with IANA naming Tessera Studio as the application (form and field
       values in `../tessera/TODO.md`), then claim the type in the file
       associations of every platform, including the Android manifest.
-      Submitted on 2026-11-30 through IANA's form, contact apps@nagylzs.eu
+      Submitted on 2026-11-30 through IANA's form (ticket [IANA #1498334],
+      status at https://tools.iana.org/public-view), contact apps@nagylzs.eu
       (the answers are in the mail there); the specification got its
       "Security considerations" for it. Waiting for the expert's review.
 - [ ] iOS and macOS leftovers: the share sheet on an iPad (untested, no
