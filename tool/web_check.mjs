@@ -3,6 +3,7 @@
 // CDP_PORT selects the Chrome; never one this session did not start.
 // node tool/web_check.mjs shot <file.png>
 // node tool/web_check.mjs click <x> <y>
+// node tool/web_check.mjs wheel <x> <y> <deltaY>
 // node tool/web_check.mjs type <text>
 // node tool/web_check.mjs key <Escape|Enter|Tab>
 // node tool/web_check.mjs open <x> <y> <file>   click, and answer the file chooser
@@ -52,6 +53,10 @@ try {
     writeFileSync(args[0], Buffer.from(data, 'base64'));
   } else if (cmd === 'click') {
     await click(+args[0], +args[1]);
+  } else if (cmd === 'wheel') {
+    await send('Input.dispatchMouseEvent', {
+      type: 'mouseWheel', x: +args[0], y: +args[1], deltaX: 0, deltaY: +args[2],
+    });
   } else if (cmd === 'type') {
     await send('Input.insertText', { text: args.join(' ') });
   } else if (cmd === 'key') {

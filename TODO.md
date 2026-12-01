@@ -203,8 +203,9 @@ it from Google Sheets as Excel.
       a phone either way up, not pinned down; at 3 the schema page's bar by
       349 px and the editors by 850 px in a 900 × 500 window.
 - [ ] Entry points beyond the desktop argument, Android intents, the
-      clipboard and drag and drop: a web `?open=<url>` query parameter,
-      Windows and Linux file associations with packaging (below).
+      clipboard and drag and drop: Windows and Linux file associations with
+      packaging (below). The web's `?open=` parameter exists since
+      2026-12-01 (`webStartSource`: a file of the page's own site only).
 - [ ] Idea (owner, 2026-10-19; not decided for the first release): a
       file dropped on the cube page opens it, as viewers do (mpv, Eye of
       GNOME). Today only the home screen is a drop target. Replace the
@@ -423,6 +424,11 @@ it from Google Sheets as Excel.
       fonts from fonts.gstatic.com — requests the user did not start,
       against the privacy promise. `--no-web-resources-cdn` bundles
       CanvasKit; verify the rest in the browser's network tab.
+      2026-12-01 (owner: under nagylzs.eu, at `/tessera-studio/app/`,
+      deployed by the website session, not by CI): the parameter, a build
+      that asks no other site for anything and the script for it exist
+      (`tool/web_site.sh`, `CLAUDE.md`). Open: the links from the README,
+      the listings and the guide once it is online.
 
 ## Done
 

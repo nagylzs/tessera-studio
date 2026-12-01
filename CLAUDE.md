@@ -837,6 +837,24 @@ and `XDG_CONFIG_HOME` pointing at a scratch directory whose
 `glib-2.0/settings/keyfile` has `[org/gnome/desktop/interface]` and
 `text-scaling-factor=1.5`. In tests,
 `tester.platformDispatcher.textScaleFactorTestValue`.
+The web version asks nothing of any site but its own (2026-12-01), which
+Flutter's defaults break twice: CanvasKit comes from www.gstatic.com, and
+the fonts for glyphs the bundled ones lack from fonts.gstatic.com (Japanese
+and Chinese, two of the app's languages; seen as 404s under `fonts/` once
+redirected). `web/flutter_bootstrap.js` points both at the app's own folder
+(`canvasKitBaseUrl`, `fontFallbackBaseUrl`), and `tool/web_site.sh` makes
+the hosted build: `--no-web-resources-cdn` (CanvasKit and Roboto in the
+build), `fonts/` filled with every file of the engine's own list in
+`main.dart.js` (725 Noto files, OFL, cached in
+`~/.cache/tessera-studio/web-fonts`), `demo/` with the demo files, and the
+base href of `https://nagylzs.eu/tessera-studio/app/`, where the website
+session deploys it from `~/transfer`. A plain `flutter build web` has no
+`fonts/`, so it shows boxes for those scripts instead of calling Google.
+Check a change with every other host blocked (`--host-resolver-rules="MAP *
+~NOTFOUND, EXCLUDE 127.0.0.1"`) and the server's log. At start the web
+version opens the file its address names (`?open=demo/sales.csv`,
+`webStartSource` in `lib/files/web_start.dart`): one of its own site only,
+as a link must not make the app fetch from elsewhere.
 The web build (first checked 2026-11-08): `flutter build web --release`,
 served by `python3 -m http.server 8765 --bind 127.0.0.1 --directory
 build/web`, in `google-chrome-stable` on Xvfb :5 with a scratch

@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+* The web version opens a file of its own site named in the address
+  (`?open=demo/sales.csv`), so a link can show an example. It no longer
+  asks any other site for anything: the drawing engine and the fonts for
+  Japanese, Chinese and other scripts used to come from Google's servers.
+
 ## 1.3.0
 
 * Charts: the chart button shows the pivot as bars, stacked bars, a line, a
