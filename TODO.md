@@ -427,8 +427,12 @@ it from Google Sheets as Excel.
       2026-12-01 (owner: under nagylzs.eu, at `/tessera-studio/app/`,
       deployed by the website session, not by CI): the parameter, a build
       that asks no other site for anything and the script for it exist
-      (`tool/web_site.sh`, `CLAUDE.md`). Open: the links from the README,
-      the listings and the guide once it is online.
+      (`tool/web_site.sh`, `CLAUDE.md`). Online since 2026-12-01 (build
+      `20261201-1237-laptop`, `e85a10e`; checked against the build file by
+      file), linked from the README. A new build goes to the website
+      session by its build id in `~/transfer` (a `.tar.gz` holding `app/`,
+      and `SHA256SUMS`); its site repository has the deploy script. Open:
+      links from the store listings and the tessera guide.
 
 ## Done
 
