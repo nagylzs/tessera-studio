@@ -29,8 +29,8 @@ round.
 
 iOS 1.3.0 approved and out on 2026-11-30 (Ready for Distribution); macOS
 in review that day. Microsoft Store: Submission 4 (1.3.18.0) is out since
-2026-11-30 too. macOS 1.3.0 approved and out on 2026-12-01. Only Google
-Play is left.
+2026-11-30 too. macOS 1.3.0 approved and out on 2026-12-01, and Google
+Play's 18 (1.3.0) that day too: 1.3.0 is out in every store.
 
 Submitted 2026-11-29 evening, all in review: Play production 18, iOS and
 macOS `1.3.0 (18)` (automatic release), Microsoft Submission 4 (publishes
@@ -316,6 +316,11 @@ it from Google Sheets as Excel.
         public, rated PEGI 3, and IARC's notice of the rating came the
         same day). macOS 1.2.1 is Ready for Distribution as well (seen in
         App Store Connect on 2026-11-29): 1.2.1 is out in every store.
+      - 1.3.0 (`1.3.0+18`, tag `v1.3.0`), the charts and the grid style
+        gallery, submitted to all four on 2026-11-29 and out in every
+        store: iOS and the Microsoft Store on 2026-11-30, macOS and
+        Google Play on 2026-12-01 (Play's public page says 1.3.0, with the
+        new texts and pictures).
       - The README's "Not released yet" note gave way to the store
         links (2026-11-01); Google Play's joined them on 2026-11-08,
         while its production release was still in review.
