@@ -26,6 +26,11 @@ open a web address or a link yourself
 [latest release](https://github.com/nagylzs/tessera-studio/releases/latest)
 here (Linux `.deb` and tarball, portable Windows build).
 
+**Try it** without installing anything:
+[open the demo in your browser](https://nagylzs.eu/tessera-studio/app/?open=demo/Sales%20by%20quarter.tsnp),
+a sample of sales by region and quarter. It runs in the page, and files
+you open there stay on your device.
+
 ## What it does
 
 A viewer, not an editor — to tables what an image viewer is to
